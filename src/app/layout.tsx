@@ -6,7 +6,7 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 
 export const metadata: Metadata = {
-  title: 'AI Hospitality Innovators',
+  title: 'Onville.ke',
   description: 'Scale Your Impact with AI-Driven Digital Innovation.',
 };
 

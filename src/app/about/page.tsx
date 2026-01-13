@@ -10,7 +10,7 @@ export default function AboutPage() {
       <section className="pt-24 pb-16 text-center bg-secondary/50">
         <div className="container px-4 mx-auto">
           <h1 className="text-4xl font-extrabold tracking-tight lg:text-5xl text-primary">
-            About AI Hospitality Innovators
+            About Onville.ke
           </h1>
           <p className="max-w-2xl mx-auto mt-4 text-lg text-foreground/80">
             We are a team of strategists, engineers, and innovators passionate about using AI to solve real-world business challenges.

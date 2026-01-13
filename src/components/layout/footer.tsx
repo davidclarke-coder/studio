@@ -42,7 +42,7 @@ export function Footer() {
         </div>
         <div className="pt-8 mt-8 border-t">
           <p className="text-sm text-center text-muted-foreground">
-            © {new Date().getFullYear()} AI Hospitality Innovators. All rights reserved.
+            © {new Date().getFullYear()} Onville.ke. All rights reserved.
           </p>
         </div>
       </div>
