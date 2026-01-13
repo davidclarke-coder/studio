@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Abstract futuristic technology background",
+      "imageUrl": "https://images.unsplash.com/photo-1684503830683-108f3e0fd03f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhYnN0cmFjdCUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzY4MzAwNDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract technology"
+    },
+    {
+      "id": "service-chatbot",
+      "description": "Illustration of a chatbot interface on a smartphone",
+      "imageUrl": "https://images.unsplash.com/photo-1762328862557-e0a36587cd3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaGF0Ym90JTIwaW50ZXJmYWNlfGVufDB8fHx8MTc2ODMzNTI4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chatbot interface"
+    },
+    {
+      "id": "service-analytics",
+      "description": "Dashboard with graphs and charts showing data analytics",
+      "imageUrl": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkYXRhJTIwZGFzaGJvYXJkfGVufDB8fHx8MTc2ODIyNjI3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data dashboard"
+    },
+    {
+      "id": "service-direct-booking",
+      "description": "Modern and luxurious hotel lobby",
+      "imageUrl": "https://images.unsplash.com/photo-1660557989725-f511e9fa6267?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxob3RlbCUyMGxvYmJ5fGVufDB8fHx8MTc2ODMzOTA2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel lobby"
+    },
+    {
+      "id": "service-integration",
+      "description": "Abstract network of connected nodes",
+      "imageUrl": "https://images.unsplash.com/photo-1717501219008-5f436ead74d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxuZXR3b3JrJTIwbm9kZXN8ZW58MHx8fHwxNzY4MzM5MDY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "network nodes"
+    },
+    {
+      "id": "service-custom-agent",
+      "description": "A robot hand shaking a human hand",
+      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyb2JvdCUyMGh1bWFufGVufDB8fHx8MTc2ODI5NjUwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "robot human"
+    },
+    {
+      "id": "about-us-team",
+      "description": "A diverse team of professionals in a modern office collaborating",
+      "imageUrl": "https://images.unsplash.com/photo-1603201667141-5a2d4c673378?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxidXNpbmVzcyUyMHRlYW18ZW58MHx8fHwxNzY4MzM5MDY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business team"
+    },
+    {
+      "id": "why-us-bg",
+      "description": "A person interacting with a futuristic digital interface",
+      "imageUrl": "https://images.unsplash.com/photo-1746016168296-f2ecff6ebbc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaWdpdGFsJTIwaW50ZXJmYWNlfGVufDB8fHx8MTc2ODMzOTA2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital interface"
+    },
+    {
+      "id": "contact-header",
+      "description": "Two people shaking hands over a business deal",
+      "imageUrl": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidXNpbmVzcyUyMGhhbmRzaGFrZXxlbnwwfHx8fDE3NjgzMjI5OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business handshake"
+    }
+  ]
 }
